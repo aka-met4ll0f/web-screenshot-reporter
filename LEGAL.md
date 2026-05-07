@@ -1,10 +1,10 @@
 # Legal Disclaimer
 
-Este repositorio se usa para captura visual de objetivos web autorizados.
+This repository is intended for visual capture of authorized web targets.
 
-- Solo debe ejecutarse con autorización explícita del propietario del objetivo.
-- También puede usarse en laboratorio propio o CTF.
-- El creador (**met4ll0f**) no se hace responsable por el uso indebido.
+- Run only with explicit authorization from the target owner.
+- It can also be used in a personal lab or CTF.
+- The creator (**met4ll0f**) is not responsible for misuse.
 
-Autor: **met4ll0f**
+Author: **met4ll0f**
 GitHub: `https://github.com/aka-met4ll0f`

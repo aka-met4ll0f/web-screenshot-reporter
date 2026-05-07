@@ -1,34 +1,34 @@
 # web-screenshot-reporter
 
 ![CI](https://github.com/aka-met4ll0f/web-screenshot-reporter/actions/workflows/ci.yml/badge.svg)
-![Tipo](https://img.shields.io/badge/Tipo-Automation-orange)
+![Type](https://img.shields.io/badge/Type-Automation-orange)
 
-## Descripción
-Script para capturar pantallas web por lote y generar un índice HTML navegable.
+## Description
+Batch web screenshot script with a navigable HTML index.
 
-## Scripts incluidos
-- `web_screenshot_report.sh`: toma capturas de pantalla y crea un visor web simple.
+## Included scripts
+- `web_screenshot_report.sh`: captures screenshots and builds a simple web viewer.
 
-## Resumen rápido
-| Script | Entrada | Salida | Uso típico |
+## Quick summary
+| Script | Input | Output | Typical use |
 |---|---|---|---|
-| `web_screenshot_report.sh` | Lista de hosts + carpeta destino | Capturas `.png` + `index.html` | Evidencia visual de superficies web |
+| `web_screenshot_report.sh` | Host list + destination folder | `.png` captures + `index.html` | Visual evidence for web-surface reviews |
 
-## Requisitos
-- Bash en Linux.
-- Comando `webscreenshot` disponible en PATH.
+## Requirements
+- Bash on Linux.
+- `webscreenshot` command available in PATH.
 
-## Uso
-1. Da permisos de ejecución:
+## Usage
+1. Grant execution permissions:
    - `chmod +x web_screenshot_report.sh`
-2. Ejecuta el script:
+2. Run the script:
    - `./web_screenshot_report.sh hosts.txt salida_screens`
-3. Abre el resultado:
+3. Open the output:
    - `salida_screens/index.html`
 
-## Autor
-- Autor: **met4ll0f**
+## Author
+- Author: **met4ll0f**
 - GitHub: `https://github.com/aka-met4ll0f`
 
-## Aviso legal
-Usar solo con permisos del propietario del objetivo o en laboratorio/CTF. El creador no se hace responsable por el mal uso.
+## Legal Notice
+Use only with target-owner permission or in a controlled lab/CTF. The creator is not responsible for misuse.
